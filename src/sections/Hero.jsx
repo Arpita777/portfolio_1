@@ -11,6 +11,7 @@ import JSLogo from "../components/JSLogo";
 import ReduxLogo from "../components/ReduxLogo";
 import HeroCamera from "../components/HeroCamera";
 import Button from "../components/Button";
+import ReactQueryLogo from "../components/ReactQueryLogo";
 
 const Hero = () => {
   const isSmall = useMediaQuery({ maxWidth: 440 });
@@ -45,6 +46,7 @@ const Hero = () => {
               <ReactLogo position={sizes.reactLogoPosition} />
               <TypeScriptLogo position={sizes.tsPosition} />
               <ReduxLogo position={sizes.reduxPosition} />
+              <ReactQueryLogo position={sizes.reactQueryPosition} />
             </group>
             <ambientLight intensity={1} />
             <directionalLight position={[10, 10, 10]} intensity={0.5} />

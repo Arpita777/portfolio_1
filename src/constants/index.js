@@ -63,6 +63,43 @@ export const clientReviews = [
 
 export const myProjects = [
   {
+    title: "Live Tracker",
+    desc: "A local-first issue tracker built with React and TypeScript. The UI updates instantly with optimistic updates, keeps working when the connection drops, and syncs changes across devices automatically once it is back.",
+    subdesc: [
+      "Built a Linear-style board with React, TypeScript (strict) and Vite: drag and drop (mouse and keyboard), a detail panel, filters, and a Cmd+K command palette.",
+      "Designed an optimistic, local-first UI: every action reads from and writes to IndexedDB (Dexie) first, so the interface responds instantly while changes queue in a transactional outbox.",
+      "Cut search response time (INP) from 2.9 s to 63 ms on 10,000 issues by virtualizing board columns with TanStack Virtual and deferring filter updates with useTransition.",
+      "Built offline-tolerant sync: edits made while disconnected are queued and replayed on reconnect, using a hybrid logical clock, per-field merge and idempotent push and pull, so devices converge to the same data.",
+      "Conflict screen to review and restore overwritten values.",
+    ],
+    href: "https://live-tracker-beta-six.vercel.app/",
+    texture: "/textures/project/tracker.mp4",
+    logo: "/assets/tracker_logo.svg",
+    logoStyle: {
+      backgroundColor: "#2A1816",
+      border: "0.2px solid #36201D",
+      boxShadow: "0px 0px 60px 0px #AA3C304D",
+    },
+    spotlight: "/assets/spotlight1.png",
+    tags: [
+      {
+        id: 1,
+        name: "React.js",
+        path: "/assets/react.svg",
+      },
+      {
+        id: 2,
+        name: "Vite",
+        path: "assets/vite.svg",
+      },
+      {
+        id: 3,
+        name: "Typescript",
+        path: "/assets/typescript.png",
+      },
+    ],
+  },
+  {
     title: "Frontend eHub",
     desc: "A full-stack React e-commerce application with JWT authentication, optimized UX, and intelligent handling of backend cold starts across independent Netlify and Render deployments.",
     subdesc: [
@@ -157,6 +194,13 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
       : isTablet
       ? [-3, -5, 5]
       : [-6, -5, 4],
+    reactQueryPosition: isSmall
+      ? [-4, -2, 0]
+      : isMobile
+      ? [-4, -1, 0]
+      : isTablet
+      ? [-7, -1, 0]
+      : [-12, -1.5, 0],
   };
 };
 
@@ -167,9 +211,9 @@ export const workExperiences = [
     pos: "Senior Consultant (Frontend Developer)",
     duration: "July 2023 - Present",
     title: [
-      "Built interactive map-based experiences using Google Maps Advanced Markers and implemented UI-level RBAC for secure, role-driven access.",
-      "Architected scalable frontend systems using Redux Toolkit, Storybook, and proven design patterns to ensure consistency and maintainability.",
-      "Improved application reliability by writing unit and integration tests using Jest and React Testing Library (RTL).",
+      "Pioneered the adoption of React Query for server-state caching across the team — introduced useQuery for reads and useMutation for writes, including optimistic updates and automatic cache invalidation",
+      "Reduced React re-render cycles by ~35% by splitting Context Providers per domain entity and memoizing expensive computations using useMemo and useCallback",
+      "Contributed to AI/Works, Thoughtworks' agentic development platform, using its dynamic spec and spec-to-code modules to produce production-ready MVPs with test cases; delivered enhancements using Claude Console.",
     ],
     icon: "/assets/twlogo.svg",
     animation: "victory",
@@ -181,7 +225,7 @@ export const workExperiences = [
     duration: "June 2021 - June 2023",
     title: [
       "Worked on Microsoft internal platforms including MPN (Microsoft Partner Network) and APPG (App Governance), delivering scalable and secure frontend solutions",
-      "Built interactive and movable data visualizations using amCharts, leveraged Material UI extensively, and handled complex asynchronous workflows",
+      "Delivered WCAG-compliant, fully keyboard-navigable, and screen-reader-compatible UI components in line with Microsoft accessibility standards.",
     ],
     icon: "/assets/innominds_logo.svg",
     animation: "clapping",
@@ -192,7 +236,7 @@ export const workExperiences = [
     pos: "Senior Engineer (UI Dev)",
     duration: "Dec 2020 - May 2021",
     title: [
-      "Led migration of the application from Angular to React, setting up the project from scratch and independently managing sprint planning, delivery, and execution",
+      "Architected Redux-based state management for normalized entity data and API-driven side effects (via Redux Thunk/Saga), serving as the primary data-fetching and caching layer",
     ],
     icon: "/assets/infosys_logo.svg",
     animation: "salute",
@@ -203,7 +247,9 @@ export const workExperiences = [
     pos: "Software Engineer (UI Dev)",
     duration: "May 2018 - Nov 2020",
     title: [
-      "Collaborated in a large Agile environment, supporting CI/CD pipelines for automated builds, testing, and deployments",
+      "Contributed to the migration of a legacy Angular application to React.",
+      "Implemented client-side routing using React Router, structuring multi-page application navigation and nested routes",
+      "Integration of RESTful APIs",
     ],
     icon: "/assets/ggktech_logo.svg",
     animation: "salute",

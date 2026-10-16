@@ -38,8 +38,10 @@ const About = () => {
             <div>
               <p className="grid-headtext">Hi, I’m Arpita Biswal</p>
               <p className="grid-subtext">
-                With 7 years of experience, I have honed my skills in frontend,
-                creating dynamic and responsive websites.
+                Senior Frontend Engineer with 8+ years of experience and deep
+                expertise in React 18+ — from rendering internals, closures, and
+                state management to modern patterns like React Query and the
+                latest hooks. Backed by strong core JavaScript fundamentals
               </p>
             </div>
           </div>
@@ -56,9 +58,12 @@ const About = () => {
             <div>
               <p className="grid-headtext">Tech Stack</p>
               <p className="grid-subtext">
-                I specialize in Javascript/Typescript with a focus on React
-                ecosystems that allow me to build robust and scalable
-                applications
+                <ol>
+                  <li>React.js (18,19)</li>
+                  <li>Redux, React Query</li>
+                  <li>Javascript, Typescript</li>
+                  <li>Agentic Code, Claude code, Figma, Git, Agile</li>
+                </ol>
               </p>
             </div>
           </div>
@@ -92,11 +97,14 @@ const About = () => {
                 I’m very flexible with time zone communications & locations
               </p>
               <p className="grid-subtext">
-                I&apos;m based in Bhubaneswar, India and open to remote work
-                worldwide.
+                I&apos;m based in Bhubaneswar, India and open to work worldwide.
               </p>
               <a href="#contact">
-              <Button name="Contact Me" isBeam containerClass="w-full mt-10" />
+                <Button
+                  name="Contact Me"
+                  isBeam
+                  containerClass="w-full mt-10"
+                />
               </a>
             </div>
           </div>
