@@ -160,6 +160,27 @@ export const myProjects = [
       },
     ],
   },
+  {
+    title: "Nested Comment (Vanilla JS)",
+    desc: "A nested commenting interface supporting hierarchical replies and comment management.",
+    subdesc: [
+      "Add new comments.",
+      "Reply to existing comments at multiple nesting levels.",
+      "Edit existing comments.",
+      "Delete comments and their nested replies.",
+      "Dynamically render nested comment structures.",
+    ],
+    href: "https://comment-widget.firebaseapp.com/?89848",
+    texture: "/textures/project/nested-comment.mp4",
+    logo: "/assets/js.svg",
+    tags: [
+      {
+        id: 2,
+        name: "JavaScript",
+        path: "/assets/js.svg",
+      },
+    ],
+  },
 ];
 
 export const calculateSizes = (isSmall, isMobile, isTablet) => {
